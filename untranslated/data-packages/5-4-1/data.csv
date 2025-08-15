@@ -1,0 +1,7 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2013,A,0,Calculated by UNSD based on available country data from the Ethiopian Time Use Survey to apply ICATUS.,SL_DOM_TSPD,231,F,Y_GE10,PT,2025-03-13T00:00:00,2013,19.30556
+2013,A,0,Calculated by UNSD based on available country data from the Ethiopian Time Use Survey to apply ICATUS.,SL_DOM_TSPD,231,M,Y_GE10,PT,2025-03-13T00:00:00,2013,6.59722
+2013,A,0,Calculated by UNSD based on available country data from the Ethiopian Time Use Survey to apply ICATUS.,SL_DOM_TSPDCW,231,F,Y_GE10,PT,2025-03-13T00:00:00,2013,3.26389
+2013,A,0,Calculated by UNSD based on available country data from the Ethiopian Time Use Survey to apply ICATUS.,SL_DOM_TSPDCW,231,M,Y_GE10,PT,2025-03-13T00:00:00,2013,0.55556
+2013,A,0,Calculated by UNSD based on available country data from the Ethiopian Time Use Survey to apply ICATUS.,SL_DOM_TSPDDC,231,F,Y_GE10,PT,2025-03-13T00:00:00,2013,16.04167
+2013,A,0,Calculated by UNSD based on available country data from the Ethiopian Time Use Survey to apply ICATUS.,SL_DOM_TSPDDC,231,M,Y_GE10,PT,2025-03-13T00:00:00,2013,6.04167

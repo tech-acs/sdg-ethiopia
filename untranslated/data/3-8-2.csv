@@ -1,0 +1,11 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+1999,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Ethiopia Socioeconomic Survey 2018-2019,SH_XPD_EARN10,231,PT,2024-12-03T00:00:00,2018,1.58
+2004,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Ethiopia Socioeconomic Survey 2018-2019,SH_XPD_EARN10,231,PT,2024-12-03T00:00:00,2018,0.82
+2011,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Ethiopia Socioeconomic Survey 2018-2019,SH_XPD_EARN10,231,PT,2024-12-03T00:00:00,2018,1.88
+2015,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Ethiopia Socioeconomic Survey 2018-2019,SH_XPD_EARN10,231,PT,2024-12-03T00:00:00,2018,2.12
+2018,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Ethiopia Socioeconomic Survey 2018-2019,SH_XPD_EARN10,231,PT,2024-12-03T00:00:00,2018,3.48
+1999,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Ethiopia Socioeconomic Survey 2018-2019,SH_XPD_EARN25,231,PT,2024-12-03T00:00:00,2018,0.11
+2004,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Ethiopia Socioeconomic Survey 2018-2019,SH_XPD_EARN25,231,PT,2024-12-03T00:00:00,2018,0.18
+2011,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Ethiopia Socioeconomic Survey 2018-2019,SH_XPD_EARN25,231,PT,2024-12-03T00:00:00,2018,0.2
+2015,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Ethiopia Socioeconomic Survey 2018-2019,SH_XPD_EARN25,231,PT,2024-12-03T00:00:00,2018,0.27
+2018,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Ethiopia Socioeconomic Survey 2018-2019,SH_XPD_EARN25,231,PT,2024-12-03T00:00:00,2018,0.57

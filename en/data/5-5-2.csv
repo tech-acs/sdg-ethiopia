@@ -1,0 +1,7 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2005,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labor Force Survey,IC_GEN_MGTL,231,F,Y_GE15,PT,2025-03-15T00:00:00,2021,20.1
+2013,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labor Force Survey,IC_GEN_MGTL,231,F,Y_GE15,PT,2025-03-15T00:00:00,2021,26.52
+2021,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labor Force Survey,IC_GEN_MGTL,231,F,Y_GE15,PT,2025-03-15T00:00:00,2021,25.43
+2005,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labor Force Survey,IC_GEN_MGTN,231,F,Y_GE15,PT,2025-03-15T00:00:00,2021,15.07
+2013,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labor Force Survey,IC_GEN_MGTN,231,F,Y_GE15,PT,2025-03-15T00:00:00,2021,21.08
+2021,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labor Force Survey,IC_GEN_MGTN,231,F,Y_GE15,PT,2025-03-15T00:00:00,2021,27.0

@@ -1,0 +1,35 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2004,A,0,Ethiopian Communications Authority,IT_MOB_2GNTWK,231,PT,2025-03-06T00:00:00,2022,,9.7
+2005,A,0,Ethiopian Communications Authority,IT_MOB_2GNTWK,231,PT,2025-03-06T00:00:00,2022,,10.0
+2006,A,0,Ethiopian Communications Authority,IT_MOB_2GNTWK,231,PT,2025-03-06T00:00:00,2022,,10.0
+2012,A,0,Ethiopian Communications Authority,IT_MOB_2GNTWK,231,PT,2025-03-06T00:00:00,2022,,73.0
+2014,A,0,Ethiopian Communications Authority,IT_MOB_2GNTWK,231,PT,2025-03-06T00:00:00,2022,,90.0
+2015,A,0,Ethiopian Communications Authority,IT_MOB_2GNTWK,231,PT,2025-03-06T00:00:00,2022,,95.0
+2016,A,0,Ethiopian Communications Authority,IT_MOB_2GNTWK,231,PT,2025-03-06T00:00:00,2022,,97.0
+2017,A,0,Ethiopian Communications Authority,IT_MOB_2GNTWK,231,PT,2025-03-06T00:00:00,2022,,97.0
+2019,A,0,Ethiopian Communications Authority,IT_MOB_2GNTWK,231,PT,2025-03-06T00:00:00,2022,,97.0
+2020,A,0,Ethiopian Communications Authority,IT_MOB_2GNTWK,231,PT,2025-03-06T00:00:00,2022,,97.0
+2021,A,0,Ethiopian Communications Authority,IT_MOB_2GNTWK,231,PT,2025-03-06T00:00:00,2022,,97.0
+2022,A,0,Ethiopian Communications Authority,IT_MOB_2GNTWK,231,PT,2025-03-06T00:00:00,2022,,99.1
+2011,A,0,Ethiopian Communications Authority,IT_MOB_3GNTWK,231,PT,2025-03-06T00:00:00,2023,,4.0
+2012,A,0,Ethiopian Communications Authority,IT_MOB_3GNTWK,231,PT,2025-03-06T00:00:00,2023,,4.0
+2013,A,0,Ethiopian Communications Authority,IT_MOB_3GNTWK,231,PT,2025-03-06T00:00:00,2023,,17.54
+2014,A,0,Ethiopian Communications Authority,IT_MOB_3GNTWK,231,PT,2025-03-06T00:00:00,2023,,65.0
+2015,A,0,Ethiopian Communications Authority,IT_MOB_3GNTWK,231,PT,2025-03-06T00:00:00,2023,,71.0
+2016,A,0,Ethiopian Communications Authority,IT_MOB_3GNTWK,231,PT,2025-03-06T00:00:00,2023,,85.0
+2017,A,0,Ethiopian Communications Authority,IT_MOB_3GNTWK,231,PT,2025-03-06T00:00:00,2023,,85.0
+2019,A,0,Ethiopian Communications Authority,IT_MOB_3GNTWK,231,PT,2025-03-06T00:00:00,2023,,85.0
+2020,A,0,Ethiopian Communications Authority,IT_MOB_3GNTWK,231,PT,2025-03-06T00:00:00,2023,,85.0
+2021,A,0,Ethiopian Communications Authority,IT_MOB_3GNTWK,231,PT,2025-03-06T00:00:00,2023,,85.0
+2022,A,0,Ethiopian Communications Authority,IT_MOB_3GNTWK,231,PT,2025-03-06T00:00:00,2023,,98.53
+2023,A,0,Ethiopian Communications Authority,IT_MOB_3GNTWK,231,PT,2025-03-06T00:00:00,2023,,98.53
+2014,A,0,Ethiopian Communications Authority,IT_MOB_4GNTWK,231,PT,2025-03-06T00:00:00,2023,,10.0
+2015,A,0,Ethiopian Communications Authority,IT_MOB_4GNTWK,231,PT,2025-03-06T00:00:00,2023,,10.0
+2016,A,0,Ethiopian Communications Authority,IT_MOB_4GNTWK,231,PT,2025-03-06T00:00:00,2023,,10.0
+2017,A,0,Ethiopian Communications Authority,IT_MOB_4GNTWK,231,PT,2025-03-06T00:00:00,2023,,7.0
+2019,A,0,Ethiopian Communications Authority,IT_MOB_4GNTWK,231,PT,2025-03-06T00:00:00,2023,,7.0
+2020,A,0,Ethiopian Communications Authority,IT_MOB_4GNTWK,231,PT,2025-03-06T00:00:00,2023,,7.0
+2021,A,0,Ethiopian Communications Authority,IT_MOB_4GNTWK,231,PT,2025-03-06T00:00:00,2023,,10.0
+2022,A,0,Ethiopian Communications Authority,IT_MOB_4GNTWK,231,PT,2025-03-06T00:00:00,2023,,33.0
+2023,A,0,Ethiopian Communications Authority,IT_MOB_4GNTWK,231,PT,2025-03-06T00:00:00,2023,,35.0
+2022,A,0,Data based on the ITU DataHub,IT_MOB_5GNTWK,231,PT,2025-03-08T00:00:00,2023,Data not available,0.0
